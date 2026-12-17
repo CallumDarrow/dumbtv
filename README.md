@@ -470,3 +470,12 @@ Scripts, docs and the launcher are [MIT](LICENSE). The device catalog is
 dumbtv bundles none of these, but downloads them when you ask for them:
 personalDNSfilter (GPL-2.0) from F-Droid, HaGeZi's Amazon tracker list (GPL-3.0),
 and SmartTube (MIT) from its own releases.
+
+
+## 🔐 API Note
+You are responsible for your API keys and quota.
+Do not commit secrets to code.
+## 🤝 Contributing
+Add examples for new API endpoints.
+## 📄 License
+MIT
